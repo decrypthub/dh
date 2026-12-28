@@ -1,0 +1,19 @@
+# Build outputs
+/dist/
+/dh
+/dh.exe
+/decrypthub
+/decrypthub.exe
+
+# Local credentials & env
+.env
+.env.*
+credentials.json
+
+# OS / editor noise
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+.vscode/
+.idea/
